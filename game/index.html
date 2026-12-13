@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Salt &amp; Signal — Tidebound Tactics</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header id="topbar">
+  <div id="title">⚓ SALT &amp; SIGNAL <span>Tidebound Tactics</span></div>
+  <div id="mapinfo"></div>
+  <div id="phase"></div>
+</header>
+<div id="turnorder" aria-label="Turn order"></div>
+<main id="layout">
+  <canvas id="board" width="864" height="648"></canvas>
+  <aside id="panel">
+    <section id="objective"></section>
+    <section id="unitcard"></section>
+    <section id="preview"></section>
+    <section id="actions"></section>
+    <section id="log"></section>
+    <section id="help">Click a keeper → green tiles are moves → click a bracketed foe to preview, click again to strike.
+      <b>Tab</b> next keeper · <b>Arrows+Enter</b> keyboard play · <b>1</b> attack <b>2</b> ability · <b>E</b> end turn · <b>M</b> mute</section>
+  </aside>
+</main>
+<div id="overlay" hidden></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
